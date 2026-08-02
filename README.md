@@ -5,7 +5,7 @@
 
 ---
 
-<img width="864" height="1184" alt="IMG_2534" src="https://github.com/user-attachments/assets/934e2bde-1856-4e5b-a75d-0666ac2950bd" />
+<img width="1280" height="1920" alt="760633017_1565452091792051_7517473242451822959_n" src="https://github.com/user-attachments/assets/f77e71f1-a506-4ffd-ab64-c5b1f083b4ee" />
 
 ---
 
