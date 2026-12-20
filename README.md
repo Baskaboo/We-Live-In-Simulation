@@ -1,20 +1,20 @@
 # 🕶️ WE LIVE IN SIMULATION (The Reality OS Engine Room)
 
-> *"I want to destroy reality we are trained to see. From the ruins of reality, I create a model that aims to explain mind and universe, accelerate evolution, simplify our thinking and enhance the pleasure in our lives."*  
-> — **The Baskaboo Manifesto**
+---
+
+> ## Why Behavior?
+> Baskaboo did not start with equations. It did not start with particles. It started by watching people.  
+> We saw the same patterns everywhere else.  
+> Abstract philosophy, complex physics, cosmic findings — we examine them as if they were people. With intentions. With defenses. With fears. With patterns that repeat.  
+> Science measures what they do.  
+> We ask why they behave that way.  
+> This seems foolish. Science would mock it. Science never thought to try it.  
+> Yet the one instrument science forgot — human behavior — may be the only instrument that can read the code.  
+> **Perhaps the best place to hide the code of a world is inside the one who is searching for it.**
 
 ---
 
 <img width="1280" height="1920" alt="760633017_1565452091792051_7517473242451822959_n" src="https://github.com/user-attachments/assets/f77e71f1-a506-4ffd-ab64-c5b1f083b4ee" />
-
----
-
-> **About Baskaboo**  
-> Baskaboo is a proposed **pro-architecture**: a framework that seeks the pattern existing before human knowledge was divided into science, psychology, theology, philosophy, art, technology, and business.  
->
-> Through four recurring Voices — **Pits, Mits, Klop, and Laram** — and the cycle **Flip → Square → Flip-back → Root**, it maps how different domains may be rendering the same deeper structure in different languages.  
->
-> Baskaboo does not ask for belief or institutional admission. It invites inspection: trace the mappings, test their coherence, look for their failures, and ask whether fragmented fields may be expressions of one prior architecture.
 
 ---
 
